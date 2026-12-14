@@ -69,6 +69,31 @@ header{border-bottom-color:#34515e}
 td button:hover{background:#304151;color:#d1f3ff}
 .tag.deny{box-shadow:inset 0 0 0 1px #ff81974a}
 .tag.alert{box-shadow:inset 0 0 0 1px #ffcc7950}
+
+/* High-readability dashboard type. */
+:root{--text:#f3f7fc;--muted:#ccd7e4}
+body{font:1rem/1.55 "Malgun Gothic","Apple SD Gothic Neo",system-ui,sans-serif}
+.brand strong{font-size:1rem}.brand small,.demo{font-size:.875rem}
+.rail h2{font-size:.875rem}.rail button{font-size:.9375rem}
+.intro h1{font-size:1.875rem;letter-spacing:-.025em;line-height:1.28}
+h2,.chart-heading h2{font-size:1.0625rem;font-weight:700}
+.card span,.chart-meta,.chart-key{font-size:.875rem}
+.card b{font-size:1.625rem;line-height:1.25}
+.chart svg{height:154px;color:#d4e0ed}
+.chart svg text{font:14px system-ui,sans-serif}
+.mix-label{font-size:.9375rem}.mix-label small,.ring-inner small{font-size:.875rem}
+.mix-label small{min-width:42px}
+button,input,select{font-size:.9375rem}
+input::placeholder{color:#c4cfdd}
+th{font-size:.875rem;color:#e0ebf7;font-weight:700}
+td{font-size:.9375rem;line-height:1.45}
+td:nth-child(1),td:nth-child(7){font-family:"Cascadia Mono",Consolas,monospace}
+td:nth-child(6){white-space:normal;min-width:13rem}
+td button{font:700 .9375rem/1.45 "Cascadia Mono",Consolas,monospace}
+.tag{font-size:.8125rem;line-height:1.45}
+footer{font-size:.875rem}
+dialog h2{font-size:1.25rem}dialog h3{font-size:1.0625rem}
+@media(max-width:800px){.intro h1{font-size:1.625rem}.rail button{font-size:.875rem}.chart svg text{font-size:16px}}
 </style><header><div class="brand"><span class="falcon-mark" aria-hidden="true">◇</span><div><strong>서울 팔콘스</strong><small>보안 관제</small></div></div><span id="mode" class="demo">가상 로그</span></header>
 <nav class="rail" aria-label="이벤트 바로 보기"><h2>이벤트 보기</h2><button data-view="" aria-pressed="true">전체 이벤트</button><button data-view="deny" aria-pressed="false">접근 거부</button><button data-view="alert" aria-pressed="false">Wazuh 경보</button><button data-view="notify" aria-pressed="false">Shuffle 알림</button></nav><main><div class="intro"><div><h1>보안 로그</h1></div><div class="controls"><button id="sample">가상 로그 복원</button><button id="import">JSONL 열기</button><input id="file" type="file" accept=".jsonl,.ndjson,.json" hidden></div></div>
 <div id="notice" role="status"></div><div class="cards" id="cards"></div><div class="charts"><section class="trend chart-panel" aria-labelledby="trend-title"><div class="chart-heading"><h2 id="trend-title">시간대별 이벤트</h2><span class="chart-meta">KST · 최근 최대 8시간</span></div><div class="chart" id="chart"></div><div class="chart-key"><span><i style="--swatch:#58efce"></i>전체 이벤트</span><span><i style="--swatch:#ff93a7"></i>접근 거부</span></div></section><section class="trend chart-panel" aria-labelledby="mix-title"><div class="chart-heading"><h2 id="mix-title">이벤트 유형</h2><span class="chart-meta">건수</span></div><div class="mix" id="mix"></div></section></div>
