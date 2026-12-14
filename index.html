@@ -6,50 +6,54 @@ html{color-scheme:light}body{background:#f6f7f8;color:#252c34;font:15px/1.5 "Mal
 .charts{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(265px,1fr);gap:12px;margin-bottom:12px}.chart-panel{min-width:0;margin:0;padding:12px 14px}.chart-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px}.chart-meta{color:#5d6a78;font-size:12px}.chart{margin-top:6px;min-height:145px;display:grid;align-content:center}.chart svg{display:block;width:100%;height:145px;color:#506175}.chart svg text{font:12px system-ui,sans-serif;fill:currentColor}.chart-key{display:flex;gap:14px;color:#5d6a78;font-size:12px;flex-wrap:wrap}.chart-key span,.mix-label{display:flex;gap:6px;align-items:center}.chart-key i,.mix-label i{width:9px;height:9px;background:var(--swatch);border-radius:2px;display:inline-block;flex:none}.mix{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:center;min-height:171px}.ring{width:108px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center}.ring-inner{width:74px;aspect-ratio:1;background:#fff;border-radius:50%;display:grid;place-content:center;text-align:center}.ring-inner b{font-size:21px;line-height:1.1}.ring-inner small{color:#5d6a78}.mix-list{display:grid;gap:6px}.mix-label{font-size:13px}.mix-label b{margin-left:auto;font-variant-numeric:tabular-nums}.mix-label small{color:#687787;min-width:38px;text-align:right}@media(max-width:980px){.charts{grid-template-columns:1fr}}@media(max-width:480px){.chart-heading{flex-wrap:wrap}.chart svg text{font-size:15px}}
 
 
-/* Soft charcoal dashboard. */
-:root{color-scheme:dark;--shell:#232830;--rail:#272d36;--panel:#2d343f;--raised:#353e4b;--line:#414b58;--text:#edf2f7;--muted:#b8c3d1;--accent:#a4d3f1}
-body{background:var(--shell);color:var(--text);font-size:15px}
-header{min-height:56px;height:56px;background:#292f38;color:var(--text);padding:0 24px;border-bottom:1px solid #39414d}
-.brand small{color:var(--muted);border-color:#46505d}
-.demo{color:#c6d0da;background:#353e49;border:0;border-radius:999px;padding:3px 10px;font-size:12px}
-.rail{top:56px;width:170px;background:var(--rail);border-color:#39414d;padding:20px 10px}
+
+/* Aurora console theme. */
+:root{color-scheme:dark;--shell:#121923;--rail:#171f2b;--panel:#1d2735;--line:#364456;--text:#edf5fc;--muted:#b4c4d7;--mint:#86e1cf;--blue:#a9c9ff}
+body{min-height:100vh;background:radial-gradient(ellipse at 85% 0%,#253747 0%,transparent 49%),radial-gradient(ellipse at 30% 24%,#1b3040 0%,transparent 58%),var(--shell);color:var(--text);font:15px/1.5 "Malgun Gothic",system-ui,sans-serif}
+header{min-height:60px;height:60px;background:#171f2bf2;color:var(--text);padding:0 25px;border-bottom:1px solid #334356}
+.brand{gap:11px}.brand strong{letter-spacing:.02em}.brand small{color:var(--muted);border-color:#405168;margin-left:10px;padding-left:10px}
+.falcon-mark{display:grid;place-items:center;width:30px;height:30px;flex:none;border-radius:10px;background:linear-gradient(145deg,#335968,#25354d);color:var(--mint);font-size:17px}
+.demo{color:#c1d5e7;background:#263649;border:1px solid #3d526b;border-radius:999px;padding:3px 10px;font-size:12px}
+.rail{top:60px;width:170px;background:#161f2bd9;border-color:#304052;padding:20px 10px}
 .rail h2{color:var(--muted);font-weight:600}
-.rail button{color:var(--muted);border:0;border-radius:9px;padding:8px 10px}
-.rail button[aria-pressed=true]{background:#3a4859;color:#e8f5ff;font-weight:700}
+.rail button{color:var(--muted);border:1px solid transparent;border-radius:12px;padding:8px 10px}
+.rail button[aria-pressed=true]{background:linear-gradient(105deg,#22443f,#23394a);border-color:#3a655f;color:#d2fff3;font-weight:700}
 main{margin-left:170px;padding:25px 24px 40px}
-.intro{margin-bottom:17px}.intro h1{font-size:28px;letter-spacing:-.025em}
-.cards,.trend,.panel{background:var(--panel);border:1px solid #38424e;border-radius:13px}
-.cards{margin-bottom:13px;overflow:hidden}
-.card,.card:nth-child(n){border-color:#404956;padding:11px 15px}
-.card b{font-size:23px;font-variant-numeric:tabular-nums}
+.intro{margin-bottom:18px}.intro h1{font-size:29px;letter-spacing:-.035em}
+.cards{gap:11px;background:transparent;border:0;overflow:visible;margin-bottom:14px}
+.card,.card:nth-child(n){padding:13px 15px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(145deg,#243143,#1b2634);box-shadow:0 4px 12px #0a111b30}
+.card b{font-size:25px;font-variant-numeric:tabular-nums}
 .card span,.chart-meta,.chart-key,.mix-label small,.muted,#notice,footer{color:var(--muted)}
-.charts{gap:13px;margin-bottom:13px}
-.chart-panel{padding:14px 15px}.chart-heading h2{font-size:15px}
-.chart svg{color:var(--muted)}.chart-key{padding-top:4px}
-.ring-inner{background:var(--panel)}.ring-inner small{color:var(--muted)}
-button,input,select{background:var(--raised);color:var(--text);border-color:transparent;border-radius:8px}
-input[type=search]{background:#252b34;padding:8px 11px;border-color:#444f5e}
-input::placeholder{color:#aebac8}
-button:focus-visible,input:focus-visible,select:focus-visible{outline-color:var(--accent)}
+.card:nth-child(2) b{color:#ffb2af}.card:nth-child(3) b{color:#eed49b}.card:nth-child(4) b{color:#a9c9ff}
+.charts{gap:14px;margin-bottom:14px}
+.trend,.panel{background:var(--panel);border-color:var(--line);border-radius:16px;box-shadow:0 6px 20px #0a111b30}
+.chart-panel{padding:15px 16px;background:linear-gradient(145deg,#243243,#1c2735)}
+.chart-heading h2{font-size:15px}
+.chart svg{color:#bdd0e1}.chart-key{padding-top:4px;color:#c5d3e4}
+.ring{box-shadow:0 0 18px #7297a91f}.ring-inner{background:#212e3d}.ring-inner small{color:var(--muted)}
+button,input,select{background:#2a3749;color:var(--text);border-color:#3d4c61;border-radius:9px}
+input[type=search]{background:#182331;padding:8px 11px;border-color:#43566c}
+input::placeholder{color:#aebed0}
+button:focus-visible,input:focus-visible,select:focus-visible{outline-color:var(--mint)}
 button:hover{filter:brightness(1.12)}
 .panel-head{padding:15px}.filter{margin-top:10px;align-items:center}
 .filter select,.filter button{min-height:38px}
 table{font-variant-numeric:tabular-nums}
-th,td{border-color:#414a57;padding:9px 11px;font-size:14px}
-th{background:#333c48;color:#dbe5f0;font-size:13px}
-tbody tr:nth-child(even) td{background:#2b323d}tbody tr:hover td{background:#394553}
-td button{color:var(--accent);font-weight:700}
-.tag{border-radius:999px;padding:2px 9px;background:#354d44;color:#c9ecdd}
-.tag.deny{background:#533b43;color:#ffcbd0}.tag.alert{background:#504634;color:#ffe2ae}.tag.notify{background:#384b5f;color:#c9e6ff}
-dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:16px 0 0 16px}
+th,td{border-color:#334253;padding:9px 11px;font-size:14px}
+th{background:#253448;color:#dbe8f6;font-size:13px}
+tbody tr:nth-child(even) td{background:#1b2533}tbody tr:hover td{background:#2b3b4e}
+td button{color:var(--blue);font-weight:700}
+.tag{border-radius:999px;padding:2px 9px;background:#284941;color:#baeedc}
+.tag.deny{background:#553941;color:#ffcbd0}.tag.alert{background:#504631;color:#ffe2ae}.tag.notify{background:#304760;color:#c9e6ff}
+dialog{background:#202d3d;color:var(--text);border:1px solid var(--line);border-radius:18px 0 0 18px}
 dt{color:var(--muted)}.detail-tabs{border-color:var(--line)}
-.detail-tabs button[aria-pressed=true]{background:#3a4859;color:#ecf5ff}
-pre{background:var(--shell);border-color:var(--line);border-radius:8px}
-li::marker{color:var(--accent)}
-@media(max-width:800px){header{padding:0 12px}.rail{width:auto;top:auto;padding:7px 10px}.rail button{padding:6px 8px}.card:nth-child(-n+2){border-color:var(--line)}main{margin:0;padding:18px 12px}.intro h1{font-size:25px}}
-</style><header><div class="brand"><div><strong>서울 팔콘스</strong><small>보안 관제</small></div></div><span id="mode" class="demo">가상 로그</span></header>
+.detail-tabs button[aria-pressed=true]{background:#284b48;color:#d4f9f0}
+pre{background:#172331;border-color:var(--line);border-radius:9px}
+li::marker{color:var(--mint)}
+@media(max-width:800px){header{padding:0 12px}.rail{width:auto;top:auto;padding:7px 10px}.rail button{padding:6px 8px}.cards{gap:8px}.card,.card:nth-child(n){padding:10px 12px}main{margin:0;padding:18px 12px}.intro h1{font-size:25px}}
+</style><header><div class="brand"><span class="falcon-mark" aria-hidden="true">◇</span><div><strong>서울 팔콘스</strong><small>보안 관제</small></div></div><span id="mode" class="demo">가상 로그</span></header>
 <nav class="rail" aria-label="이벤트 바로 보기"><h2>이벤트 보기</h2><button data-view="" aria-pressed="true">전체 이벤트</button><button data-view="deny" aria-pressed="false">접근 거부</button><button data-view="alert" aria-pressed="false">Wazuh 경보</button><button data-view="notify" aria-pressed="false">Shuffle 알림</button></nav><main><div class="intro"><div><h1>보안 로그</h1></div><div class="controls"><button id="sample">가상 로그 복원</button><button id="import">JSONL 열기</button><input id="file" type="file" accept=".jsonl,.ndjson,.json" hidden></div></div>
-<div id="notice" role="status"></div><div class="cards" id="cards"></div><div class="charts"><section class="trend chart-panel" aria-labelledby="trend-title"><div class="chart-heading"><h2 id="trend-title">시간대별 이벤트</h2><span class="chart-meta">KST · 최근 최대 8시간</span></div><div class="chart" id="chart"></div><div class="chart-key"><span><i style="--swatch:#85bdf0"></i>전체 이벤트</span><span><i style="--swatch:#f48b86"></i>접근 거부</span></div></section><section class="trend chart-panel" aria-labelledby="mix-title"><div class="chart-heading"><h2 id="mix-title">이벤트 유형</h2><span class="chart-meta">건수</span></div><div class="mix" id="mix"></div></section></div>
+<div id="notice" role="status"></div><div class="cards" id="cards"></div><div class="charts"><section class="trend chart-panel" aria-labelledby="trend-title"><div class="chart-heading"><h2 id="trend-title">시간대별 이벤트</h2><span class="chart-meta">KST · 최근 최대 8시간</span></div><div class="chart" id="chart"></div><div class="chart-key"><span><i style="--swatch:#82dfcf"></i>전체 이벤트</span><span><i style="--swatch:#ff9b9b"></i>접근 거부</span></div></section><section class="trend chart-panel" aria-labelledby="mix-title"><div class="chart-heading"><h2 id="mix-title">이벤트 유형</h2><span class="chart-meta">건수</span></div><div class="mix" id="mix"></div></section></div>
 <section class="panel"><div class="panel-head"><h2>이벤트 목록</h2><div class="filter"><input id="search" type="search" placeholder="요청 ID, 계정, 대상 검색" aria-label="요청 ID, 계정, 대상 검색"><select id="source" aria-label="수집 출처"><option value="">모든 출처</option><option>APP</option><option>Wazuh</option><option>Shuffle</option></select><select id="result" aria-label="이벤트 종류"><option value="">모든 종류</option><option value="allow">허용</option><option value="deny">거부</option><option value="alert">경보</option><option value="notify">알림</option></select><button id="clear">초기화</button></div></div><div class="scroll"><table><thead><tr><th>시각 (KST)</th><th>출처</th><th>이벤트</th><th>계정</th><th>대상</th><th>규칙·사유</th><th>요청 ID</th></tr></thead><tbody id="rows"></tbody></table></div><footer id="count" aria-live="polite"></footer></section></main>
 <dialog id="detail"><div class="dialog-head"><div><h2>요청 추적</h2><p id="detail-id" class="muted"></p></div><form method="dialog"><button autofocus>닫기</button></form></div><dl id="fields"></dl><div class="detail-tabs"><button type="button" data-detail="trace" aria-pressed="true">타임라인</button><button type="button" data-detail="json" aria-pressed="false">이벤트 JSON</button></div><section id="trace-pane" class="detail-content"><h3>연결된 이벤트</h3><ol id="timeline"></ol></section><pre id="json-pane" hidden></pre></dialog>
 <script>
@@ -73,7 +77,7 @@ const fmt=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',hour:'2-digit',
 const dayFmt=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'});
 const time=e=>fmt.format(new Date(e.timestamp));
 function make(tag,value,cls){const e=document.createElement(tag);e.textContent=value;if(cls)e.className=cls;return e}
-const tones={allow:'#70b79d',deny:'#f48b86',alert:'#d6b777',notify:'#8eaed3'};
+const tones={allow:'#70b79d',deny:'#ff9b9b',alert:'#d6b777',notify:'#8eaed3'};
 function svgNode(tag,attrs,value){
  const el=document.createElementNS('http://www.w3.org/2000/svg',tag);
  for(const [k,v] of Object.entries(attrs))el.setAttribute(k,v);
@@ -97,8 +101,9 @@ function drawCharts(rows){
   const y=n=>bottom-n*(bottom-top)/max;
   const svg=svgNode('svg',{viewBox:'0 0 540 145',role:'img','aria-label':'시간대별 전체 이벤트와 접근 거부'});
   const short=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
-  for(let n=0;n<=max;n+=step){svg.append(svgNode('line',{x1:left,y1:y(n),x2:right,y2:y(n),stroke:'#465160'}),svgNode('text',{x:left-7,y:y(n)+4,'text-anchor':'end'},String(n)));}
-  for(const [j,color] of [[1,'#85bdf0'],[2,'#f48b86']]){
+  for(let n=0;n<=max;n+=step){svg.append(svgNode('line',{x1:left,y1:y(n),x2:right,y2:y(n),stroke:'#435367'}),svgNode('text',{x:left-7,y:y(n)+4,'text-anchor':'end'},String(n)));}
+  if(data.length>1){const area=data.map((d,i)=>x(i)+','+y(d[1])).join(' ');svg.append(svgNode('polygon',{points:x(0)+','+bottom+' '+area+' '+x(data.length-1)+','+bottom,fill:'#82dfcf','fill-opacity':'.12'}));}
+  for(const [j,color] of [[1,'#82dfcf'],[2,'#ff9b9b']]){
    svg.append(svgNode('polyline',{points:data.map((d,i)=>x(i)+','+y(d[j])).join(' '),fill:'none',stroke:color,'stroke-width':2.5,'stroke-linejoin':'round'}));
    data.forEach((d,i)=>{const point=svgNode('circle',{cx:x(i),cy:y(d[j]),r:3.3,fill:color});point.append(svgNode('title',{},short.format(new Date(d[0]))+' · '+(j===1?'전체':'거부')+' '+d[j]+'건'));svg.append(point);});
   }
