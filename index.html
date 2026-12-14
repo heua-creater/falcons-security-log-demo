@@ -5,44 +5,48 @@ body{background:#101c29;color:#e5edf6}header{padding:14px 28px;background:#12253
 html{color-scheme:light}body{background:#f6f7f8;color:#252c34;font:15px/1.5 "Malgun Gothic",system-ui,sans-serif}header{min-height:52px;height:52px;background:#fff;color:#26333d;padding:0 24px;border-bottom:1px solid #dde2e7}.brand small{display:inline;color:#66717e;margin-left:14px;border-left:1px solid #dce1e5;padding-left:14px}.brand strong{letter-spacing:0}.demo{color:#66717e;border:0;border-radius:0;padding:0;font-size:13px}.rail{top:52px;width:170px;background:#f0f2f4;border-color:#dce1e5;padding:20px 10px}.rail h2{color:#697380;font-weight:500}.rail button{color:#35414e;border:0;border-radius:4px}.rail button[aria-pressed=true]{background:#e0e7ee;color:#294963;font-weight:700}main{margin-left:170px;padding:24px 24px 40px}h1{font-size:25px;letter-spacing:-.03em}.intro{margin-bottom:12px;align-items:center}h2{font-size:17px}.cards{gap:0;margin-bottom:13px;border:1px solid #dce1e5;border-radius:6px;background:white}.card,.card:nth-child(n){border:0;border-right:1px solid #e4e7ea;border-radius:0;padding:9px 13px;background:transparent}.card:last-child{border-right:0}.card span{font-size:13px}.card b{font-size:19px;line-height:1.25}.trend,.panel{background:#fff;border-color:#dce1e5;border-radius:6px}.trend{padding:8px 12px;margin-bottom:12px}.trend summary{cursor:pointer;font-size:14px}.trend .legend{margin-left:12px;font-size:12px}.track{background:#eef1f4}.card span,.legend,footer,#notice,.muted{color:#5d6a78}#notice:empty{display:none}button,input,select{background:#fff;color:#303b46;border-color:#cfd6dd;border-radius:5px;padding:6px 9px;font-size:14px}.panel-head{padding:12px}.filter{margin-top:9px}th,td{border-color:#e4e7ea;padding:8px 10px;font-size:13px}th{background:#f5f6f7;color:#4c5966}tr:hover td{background:#f7f9fb}td button{color:#315c7d;padding:1px 3px}.tag{border-radius:4px;background:#edf4ef;color:#315740;font-size:12px}.tag.deny{background:#f8eceb;color:#933b36}.tag.alert{background:#f4efe4;color:#715728}.tag.notify{background:#eaf0f5;color:#335b7b}dialog{background:white;color:#252c34;border-color:#dce1e5}dt{color:#5d6a78}.detail-tabs{border-color:#dce1e5}.detail-tabs button[aria-pressed=true]{background:#e5edf4;color:#294963}pre{background:#f6f7f8;border-color:#dce1e5}li::marker{color:#315c7d}@media(max-width:800px){header{padding:0 12px}.rail{width:auto;top:auto;padding:6px 10px}.rail button{font-size:13px}main{margin:0;padding:17px 12px}.intro{align-items:start}.cards{grid-template-columns:repeat(2,1fr)}.card:nth-child(-n+2){border-bottom:1px solid #e4e7ea}}
 .charts{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(265px,1fr);gap:12px;margin-bottom:12px}.chart-panel{min-width:0;margin:0;padding:12px 14px}.chart-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px}.chart-meta{color:#5d6a78;font-size:12px}.chart{margin-top:6px;min-height:145px;display:grid;align-content:center}.chart svg{display:block;width:100%;height:145px;color:#506175}.chart svg text{font:12px system-ui,sans-serif;fill:currentColor}.chart-key{display:flex;gap:14px;color:#5d6a78;font-size:12px;flex-wrap:wrap}.chart-key span,.mix-label{display:flex;gap:6px;align-items:center}.chart-key i,.mix-label i{width:9px;height:9px;background:var(--swatch);border-radius:2px;display:inline-block;flex:none}.mix{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:center;min-height:171px}.ring{width:108px;aspect-ratio:1;border-radius:50%;display:grid;place-items:center}.ring-inner{width:74px;aspect-ratio:1;background:#fff;border-radius:50%;display:grid;place-content:center;text-align:center}.ring-inner b{font-size:21px;line-height:1.1}.ring-inner small{color:#5d6a78}.mix-list{display:grid;gap:6px}.mix-label{font-size:13px}.mix-label b{margin-left:auto;font-variant-numeric:tabular-nums}.mix-label small{color:#687787;min-width:38px;text-align:right}@media(max-width:980px){.charts{grid-template-columns:1fr}}@media(max-width:480px){.chart-heading{flex-wrap:wrap}.chart svg text{font-size:15px}}
 
-/* Charcoal theme for the log console. */
-:root{color-scheme:dark;--shell:#20252d;--rail:#242a33;--panel:#2a303a;--line:#414b59;--text:#eef2f7;--muted:#b5becb;--accent:#8dc4ec;--head:#303845}
+
+/* Soft charcoal dashboard. */
+:root{color-scheme:dark;--shell:#232830;--rail:#272d36;--panel:#2d343f;--raised:#353e4b;--line:#414b58;--text:#edf2f7;--muted:#b8c3d1;--accent:#a4d3f1}
 body{background:var(--shell);color:var(--text);font-size:15px}
-header{background:var(--rail);color:var(--text);border-color:var(--line)}
-.brand small{color:var(--muted);border-color:var(--line)}
-.demo{color:var(--muted);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
-.rail{background:var(--rail);border-color:var(--line)}
-.rail h2{color:var(--muted);font-weight:700}
-.rail button{color:var(--muted);padding:8px 10px}
-.rail button[aria-pressed=true]{background:#354355;color:#ecf5ff;box-shadow:inset 3px 0 #8dc4ec}
-.intro{margin-bottom:16px}.intro h1{font-size:29px;letter-spacing:-.025em}
-.cards,.trend,.panel{background:var(--panel);border-color:var(--line);border-radius:6px}
-.cards{margin-bottom:12px}
-.card,.card:nth-child(n){border-color:var(--line);padding:10px 14px}
+header{min-height:56px;height:56px;background:#292f38;color:var(--text);padding:0 24px;border-bottom:1px solid #39414d}
+.brand small{color:var(--muted);border-color:#46505d}
+.demo{color:#c6d0da;background:#353e49;border:0;border-radius:999px;padding:3px 10px;font-size:12px}
+.rail{top:56px;width:170px;background:var(--rail);border-color:#39414d;padding:20px 10px}
+.rail h2{color:var(--muted);font-weight:600}
+.rail button{color:var(--muted);border:0;border-radius:9px;padding:8px 10px}
+.rail button[aria-pressed=true]{background:#3a4859;color:#e8f5ff;font-weight:700}
+main{margin-left:170px;padding:25px 24px 40px}
+.intro{margin-bottom:17px}.intro h1{font-size:28px;letter-spacing:-.025em}
+.cards,.trend,.panel{background:var(--panel);border:1px solid #38424e;border-radius:13px}
+.cards{margin-bottom:13px;overflow:hidden}
+.card,.card:nth-child(n){border-color:#404956;padding:11px 15px}
 .card b{font-size:23px;font-variant-numeric:tabular-nums}
 .card span,.chart-meta,.chart-key,.mix-label small,.muted,#notice,footer{color:var(--muted)}
-.chart-panel{padding:13px 14px}.chart-heading h2{font-size:15px}
-.chart svg{color:var(--muted)}.chart-key{padding-top:3px}
+.charts{gap:13px;margin-bottom:13px}
+.chart-panel{padding:14px 15px}.chart-heading h2{font-size:15px}
+.chart svg{color:var(--muted)}.chart-key{padding-top:4px}
 .ring-inner{background:var(--panel)}.ring-inner small{color:var(--muted)}
-button,input,select{background:#303845;color:var(--text);border-color:#4c5767}
-input[type=search]{background:#242b35;padding:8px 10px}
-input::placeholder{color:#aab5c3}
+button,input,select{background:var(--raised);color:var(--text);border-color:transparent;border-radius:8px}
+input[type=search]{background:#252b34;padding:8px 11px;border-color:#444f5e}
+input::placeholder{color:#aebac8}
 button:focus-visible,input:focus-visible,select:focus-visible{outline-color:var(--accent)}
-button:hover{filter:brightness(1.13)}
-.panel-head{padding:14px}.filter{margin-top:10px;align-items:center}
+button:hover{filter:brightness(1.12)}
+.panel-head{padding:15px}.filter{margin-top:10px;align-items:center}
 .filter select,.filter button{min-height:38px}
 table{font-variant-numeric:tabular-nums}
-th,td{border-color:var(--line);padding:9px 11px;font-size:14px}
-th{background:var(--head);color:#d8e2ee;font-size:13px}
-tbody tr:nth-child(even) td{background:#282f39}tr:hover td{background:#343f4e}
+th,td{border-color:#414a57;padding:9px 11px;font-size:14px}
+th{background:#333c48;color:#dbe5f0;font-size:13px}
+tbody tr:nth-child(even) td{background:#2b323d}tbody tr:hover td{background:#394553}
 td button{color:var(--accent);font-weight:700}
-.tag{background:#314a40;color:#bfe8d5}.tag.deny{background:#57383d;color:#ffc8c8}.tag.alert{background:#52452f;color:#ffe1a4}.tag.notify{background:#33495b;color:#c5e6ff}
-dialog{background:var(--panel);color:var(--text);border-color:var(--line)}
+.tag{border-radius:999px;padding:2px 9px;background:#354d44;color:#c9ecdd}
+.tag.deny{background:#533b43;color:#ffcbd0}.tag.alert{background:#504634;color:#ffe2ae}.tag.notify{background:#384b5f;color:#c9e6ff}
+dialog{background:var(--panel);color:var(--text);border:1px solid var(--line);border-radius:16px 0 0 16px}
 dt{color:var(--muted)}.detail-tabs{border-color:var(--line)}
-.detail-tabs button[aria-pressed=true]{background:#354355;color:#ecf5ff}
-pre{background:var(--shell);border-color:var(--line)}
+.detail-tabs button[aria-pressed=true]{background:#3a4859;color:#ecf5ff}
+pre{background:var(--shell);border-color:var(--line);border-radius:8px}
 li::marker{color:var(--accent)}
-@media(max-width:800px){.rail button{padding:6px 8px}.card:nth-child(-n+2){border-color:var(--line)}.intro h1{font-size:25px}}
+@media(max-width:800px){header{padding:0 12px}.rail{width:auto;top:auto;padding:7px 10px}.rail button{padding:6px 8px}.card:nth-child(-n+2){border-color:var(--line)}main{margin:0;padding:18px 12px}.intro h1{font-size:25px}}
 </style><header><div class="brand"><div><strong>서울 팔콘스</strong><small>보안 관제</small></div></div><span id="mode" class="demo">가상 로그</span></header>
 <nav class="rail" aria-label="이벤트 바로 보기"><h2>이벤트 보기</h2><button data-view="" aria-pressed="true">전체 이벤트</button><button data-view="deny" aria-pressed="false">접근 거부</button><button data-view="alert" aria-pressed="false">Wazuh 경보</button><button data-view="notify" aria-pressed="false">Shuffle 알림</button></nav><main><div class="intro"><div><h1>보안 로그</h1></div><div class="controls"><button id="sample">가상 로그 복원</button><button id="import">JSONL 열기</button><input id="file" type="file" accept=".jsonl,.ndjson,.json" hidden></div></div>
 <div id="notice" role="status"></div><div class="cards" id="cards"></div><div class="charts"><section class="trend chart-panel" aria-labelledby="trend-title"><div class="chart-heading"><h2 id="trend-title">시간대별 이벤트</h2><span class="chart-meta">KST · 최근 최대 8시간</span></div><div class="chart" id="chart"></div><div class="chart-key"><span><i style="--swatch:#85bdf0"></i>전체 이벤트</span><span><i style="--swatch:#f48b86"></i>접근 거부</span></div></section><section class="trend chart-panel" aria-labelledby="mix-title"><div class="chart-heading"><h2 id="mix-title">이벤트 유형</h2><span class="chart-meta">건수</span></div><div class="mix" id="mix"></div></section></div>
